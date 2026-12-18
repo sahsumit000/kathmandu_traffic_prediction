@@ -1,0 +1,10 @@
+{
+  "train_rows": 402600,
+  "test_rows": 36000,
+  "test_period_start": "2025-11-02 00:00:00",
+  "regression_MAE": 0.0282,
+  "regression_R2": 0.9663,
+  "classification_accuracy": 0.9329,
+  "classification_macro_F1": 0.8204,
+  "baseline_MAE_historical_average": 0.0295
+}
